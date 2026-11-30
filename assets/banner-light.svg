@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 228" width="920" height="228" role="img" aria-label="Kite (@ByKite) — Systems and AI Infrastructure">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a7f37"/>
+      <stop offset="55%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#8250df"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="227" rx="12" fill="url(#bg)" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="918" height="36" rx="11" fill="#f6f8fa"/>
+  <line x1="1" y1="37" x2="919" y2="37" stroke="#d0d7de"/>
+
+  <circle cx="22" cy="19" r="5" fill="#cf222e" opacity="0.75"/>
+  <circle cx="38" cy="19" r="5" fill="#bf8700" opacity="0.75"/>
+  <circle cx="54" cy="19" r="5" fill="#1a7f37" opacity="0.75"/>
+
+  <text x="76" y="23" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">kite@bykite:~/systems — deterministic-primitives</text>
+  <text x="898" y="23" text-anchor="end" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">PYTHON · RUST/WASM · TYPESCRIPT</text>
+
+  <text x="28" y="78" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.3">Kite</text>
+  <text x="88" y="78" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">@ByKite</text>
+  <rect x="170" y="62" width="112" height="21" rx="10.5" fill="#dafbe1" stroke="#1a7f37"/>
+  <circle cx="183" cy="72.5" r="3.5" fill="#1a7f37"/>
+  <text x="193" y="76.5" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">FAIL-CLOSED</text>
+
+  <text x="28" y="106" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Runtime guardrails, zero-dependency CLI &amp; MCP primitives, and WebAssembly systems tooling.</text>
+
+  <rect x="28" y="122" width="864" height="2" fill="url(#accent)" opacity="0.7" rx="1"/>
+
+  <g transform="translate(28, 138)">
+    <rect x="0" y="0" width="276" height="68" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="14" y="22" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">01 // SPEND &amp; LOOP FUSE</text>
+    <text x="14" y="42" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">uvx tokfuse</text>
+    <text x="14" y="58" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Pre-reserved USD cap &amp; MCP loop breaker</text>
+  </g>
+
+  <g transform="translate(322, 138)">
+    <rect x="0" y="0" width="276" height="68" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="14" y="22" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">02 // CONTRACT &amp; DRIFT GUARD</text>
+    <text x="14" y="42" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">uvx domdrift</text>
+    <text x="14" y="58" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Soft-block exit 3 vs &lt;2KB redacted diff</text>
+  </g>
+
+  <g transform="translate(616, 138)">
+    <rect x="0" y="0" width="276" height="68" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="14" y="22" fill="#8250df" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">03 // SYSTEMS &amp; PROTOCOLS</text>
+    <text x="14" y="42" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">i8051-wasm · x402-mcp</text>
+    <text x="14" y="58" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Browser MCU emulation &amp; USDC settlement</text>
+  </g>
+</svg>
