@@ -30,7 +30,7 @@ Standalone apps and games ship on their own domains and storefronts. This GitHub
 - **One sharp loop** — solve one concrete failure mode cleanly instead of shipping a framework.
 - **Ten-second setup** — a URL, one store click, or a single `uvx` / `npx` command with zero runtime bloat.
 - **Solo end-to-end** — product design, TypeScript, Python, systems plumbing, and distribution under one roof.
-- **Upstream patches** — fixes in tools I rely on ([Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2655), [Plannotator](https://github.com/backnotprop/plannotator/pull/3879), [Pico SDK](https://github.com/raspberrypi/pico-sdk/pull/3327), [Serein](https://github.com/ViceVerse-cz/Serein/pull/1106)).
+- **Upstream patches** — fixes in tools I rely on ([Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2655), [Plannotator](https://github.com/backnotprop/plannotator/pull/3879), [Serein](https://github.com/ViceVerse-cz/Serein/pull/1106)).
 
 </td>
 </tr>
