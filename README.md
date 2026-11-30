@@ -1,39 +1,36 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Kite (@ByKite) — Systems and AI Infrastructure" src="./assets/banner-dark.svg" width="100%">
+  <img alt="Hi, I'm Kite — Independent Developer & Product Maker" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
 <br>
 
-I build deterministic guardrails and single-purpose Unix / MCP primitives that sit between autonomous models and production infrastructure: pre-flight budget locks, structural contract verifiers, on-chain micropayment bridges, and browser-native hardware emulators.
+I'm an independent developer and product engineer. I like taking a single everyday annoyance or odd curiosity and shipping a self-contained piece of software around it — whether that ends up as a web app, a browser extension, an indie game, or a command-line utility.
 
-```sh
-# 1. Pre-reserve worst-case LLM spend before opening sockets & trip repeated MCP tool loops
-uvx tokfuse --max-usd 1.50 --max-loop 3 -- python agent.py
+Most of my standalone apps and games live on their own domains and storefronts; this GitHub is my public workbench for open-source tools, small experiments, and patches to projects I use daily.
 
-# 2. Verify HTML/JSON contracts: exit 0 on match, exit 3 on Cloudflare block, exit 2 with <2KB diff
-curl -sL https://example.com/catalog | uvx domdrift check -c contract.json
-```
+<table>
+<tr>
+<td width="52%" valign="top">
 
-### Open-Source Systems & Primitives
+**On the Workbench**
 
-| Project | Stack | Mechanism & Boundary | Status |
-| :--- | :--- | :--- | :--- |
-| **[tokfuse](https://github.com/ByKite/tokfuse)** | `Python 3.11+` · `stdlib` | Local HTTP/SSE proxy (`BEGIN IMMEDIATE` SQLite WAL) that reserves `input + max_tokens` USD pre-flight and refunds unused delta on settle, paired with a `stdio` MCP loop breaker and process-group reaper. | [![PyPI](https://img.shields.io/pypi/v/tokfuse?style=flat-square&color=0969da)](https://pypi.org/project/tokfuse/) [![CI](https://github.com/ByKite/tokfuse/actions/workflows/ci.yml/badge.svg)](https://github.com/ByKite/tokfuse/actions/workflows/ci.yml) |
-| **[domdrift](https://github.com/ByKite/domdrift)** | `Python 3.11+` · `stdlib` | HTML5 CSS & JSONPath contract verifier that separates `HTTP 200` anti-bot challenges (`exit 3`) from layout drift (`exit 2`, `<2KB` secret-redacted repair bundle via prefix bisection) + SSRF-safe MCP server. | [![PyPI](https://img.shields.io/pypi/v/domdrift?style=flat-square&color=0969da)](https://pypi.org/project/domdrift/) [![CI](https://github.com/ByKite/domdrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ByKite/domdrift/actions/workflows/ci.yml) |
-| **[datatoll-mcp](https://github.com/ByKite/datatoll-mcp)** | `TypeScript` · `MCP` · `x402` | Stateless Streamable HTTP MCP bridge with Base USDC (`x402`) per-request cryptographic settlement for structured commercial datasets. | [![License: MIT](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](https://github.com/ByKite/datatoll-mcp/blob/main/LICENSE) |
-| **[LanQiao](https://github.com/ByKite/LanQiao)** | `Rust` · `WASM` · `React` | Cycle-accurate Intel 8051 MCU simulator compiled to `wasm32-unknown-unknown`, executing Keil `.hex` binaries client-side with matrix keypad, UART baud timing, and LED PWM integration. | [![Live Demo](https://img.shields.io/badge/demo-live-1a7f37?style=flat-square)](https://lanqiao.thecode.blog/) [![CI](https://github.com/ByKite/LanQiao/actions/workflows/ci.yml/badge.svg)](https://github.com/ByKite/LanQiao/actions/workflows/ci.yml) |
-| **[handwriting-answer](https://github.com/ByKite/handwriting-answer)** | `Python` · `FastAPI` · `React` | Local-first multimodal reasoning and A4 stroke-layout synthesis workbench over OpenAI-compatible Vision & Image endpoints. | [![CI](https://github.com/ByKite/handwriting-answer/actions/workflows/ci.yml/badge.svg)](https://github.com/ByKite/handwriting-answer/actions/workflows/ci.yml) |
+- **[LanQiao](https://lanqiao.thecode.blog/)** — drag a Keil `.hex` file into the browser and run an 8051 MCU board in WebAssembly
+- **[tokfuse](https://github.com/ByKite/tokfuse)** & **[domdrift](https://github.com/ByKite/domdrift)** — tiny zero-dependency `uvx` tools for keeping AI agents and web scrapers predictable
+- **[handwriting-answer](https://github.com/ByKite/handwriting-answer)** — turns problem snapshots into realistic A4 handwritten sheets
+- **[datatoll-mcp](https://github.com/ByKite/datatoll-mcp)** — pay-per-call MCP bridge settled over Base USDC
 
-### Selected Upstream Engineering
+</td>
+<td width="48%" valign="top">
 
-- **[unclecode/crawl4ai#2655](https://github.com/unclecode/crawl4ai/pull/2655)** (`88k+ ★`) — Preserved `RoundRobinProxyStrategy` proxy pools across `CrawlerRunConfig.dump()` / `load()` serialization round-trips and guarded empty iterators against PEP 479 `RuntimeError` while keeping `Provenance.UNTRUSTED` rejection intact.
-- **[backnotprop/plannotator#3879](https://github.com/backnotprop/plannotator/pull/3879)** (`15.8k+ ★`) — Handled trailing tab timestamp metadata when unquoting C-escaped Git diff file paths in code review patches.
-- **[ViceVerse-cz/Serein#1106](https://github.com/ViceVerse-cz/Serein/pull/1106)** (`2k ★` · Merged) — Decoupled Arch Linux package dependency version floors from build-host installed package versions.
+**How I Like to Build**
 
-### Engineering Principles
+- **Small over bloated** — ship one crisp loop first; anything added dilutes everything else.
+- **Ten-second onboarding** — a URL, one store click, or a single `uvx` / `npx` command.
+- **Full-stack solo** — design, TypeScript, Python, Rust/WASM, and distribution under one roof.
+- **Give back upstream** — occasional bugfixes in tools I rely on ([Crawl4AI](https://github.com/unclecode/crawl4ai/pull/2655), [Plannotator](https://github.com/backnotprop/plannotator/pull/3879), [Pico SDK](https://github.com/raspberrypi/pico-sdk), [Serein](https://github.com/ViceVerse-cz/Serein/pull/1106)).
 
-- **Zero-dependency cold start where possible**: CLI guardrails (`tokfuse`, `domdrift`) ship on pure Python 3.11+ standard library so `uvx <tool>` starts in milliseconds inside ephemeral CI runners and agent sandboxes without C-extension or transitive version conflicts.
-- **Explicit failure exit codes over silent fallbacks**: Separate network/input errors (`1`), structural drift (`2`), anti-bot soft-blocks (`3`), and budget/loop trips (`75`/`76`) at the process boundary before downstream state is mutated.
-- **Least-privilege supply chain**: All GitHub Actions workflows run with `permissions: contents: read`, `persist-credentials: false`, SHA-pinned actions, and OIDC trusted publishing.
+</td>
+</tr>
+</table>
